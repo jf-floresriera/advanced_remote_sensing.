@@ -1,0 +1,65 @@
+analisis,fecha,detalle,valor
+diseño (sin imágenes),2021-07-20,varianza explicada por fila,0.059
+diseño (sin imágenes),2021-07-20,varianza explicada por col,0.104
+diseño (sin imágenes),2021-07-30,varianza explicada por fila,0.076
+diseño (sin imágenes),2021-07-30,varianza explicada por col,0.136
+diseño (sin imágenes),2021-08-04,varianza explicada por fila,0.61
+diseño (sin imágenes),2021-08-04,varianza explicada por col,0.037
+diseño (sin imágenes),2021-08-11,varianza explicada por fila,0.887
+diseño (sin imágenes),2021-08-11,varianza explicada por col,0.02
+diseño (sin imágenes),2021-08-17,varianza explicada por fila,0.831
+diseño (sin imágenes),2021-08-17,varianza explicada por col,0.028
+diseño (sin imágenes),2021-08-27,varianza explicada por fila,0.834
+diseño (sin imágenes),2021-08-27,varianza explicada por col,0.038
+diseño (sin imágenes),2021-08-31,varianza explicada por fila,0.886
+diseño (sin imágenes),2021-08-31,varianza explicada por col,0.056
+diseño (sin imágenes),2021-09-07,varianza explicada por fila,0.64
+diseño (sin imágenes),2021-09-07,varianza explicada por col,0.054
+señal por variable,2021-07-29,NDVI_sd,-0.136
+señal por variable,2021-07-29,NDRE_sd,-0.145
+señal por variable,2021-07-29,PSRI_sd,-0.037
+señal por variable,2021-07-29,REr_sd,-0.19
+señal por variable,2021-07-29,nir_sd,-0.127
+señal por variable,2021-07-29,red_sd,-0.16
+señal por variable,2021-07-29,REr,-0.241
+señal por variable,2021-07-29,MTCI_PS,0.212
+señal por variable,2021-08-04,NDVI_sd,-0.035
+señal por variable,2021-08-04,NDRE_sd,0.057
+señal por variable,2021-08-04,PSRI_sd,0.03
+señal por variable,2021-08-04,REr_sd,0.044
+señal por variable,2021-08-04,nir_sd,0.143
+señal por variable,2021-08-04,red_sd,-0.011
+señal por variable,2021-08-04,REr,-0.165
+señal por variable,2021-08-04,MTCI_PS,0.017
+señal por variable,2021-08-14,NDVI_sd,-0.186
+señal por variable,2021-08-14,NDRE_sd,-0.047
+señal por variable,2021-08-14,PSRI_sd,-0.007
+señal por variable,2021-08-14,REr_sd,-0.178
+señal por variable,2021-08-14,nir_sd,-0.205
+señal por variable,2021-08-14,red_sd,-0.315
+señal por variable,2021-08-14,REr,-0.378
+señal por variable,2021-08-14,MTCI_PS,0.372
+señal por variable,2021-08-16,NDVI_sd,-0.094
+señal por variable,2021-08-16,NDRE_sd,-0.171
+señal por variable,2021-08-16,PSRI_sd,0.015
+señal por variable,2021-08-16,REr_sd,-0.066
+señal por variable,2021-08-16,nir_sd,-0.062
+señal por variable,2021-08-16,red_sd,-0.106
+señal por variable,2021-08-16,REr,-0.462
+señal por variable,2021-08-16,MTCI_PS,0.314
+señal por variable,2021-08-28,NDVI_sd,-0.018
+señal por variable,2021-08-28,NDRE_sd,0.051
+señal por variable,2021-08-28,PSRI_sd,-0.051
+señal por variable,2021-08-28,REr_sd,-0.036
+señal por variable,2021-08-28,nir_sd,0.016
+señal por variable,2021-08-28,red_sd,-0.049
+señal por variable,2021-08-28,REr,-0.337
+señal por variable,2021-08-28,MTCI_PS,0.258
+señal por variable,2021-08-31,NDVI_sd,-0.025
+señal por variable,2021-08-31,NDRE_sd,-0.063
+señal por variable,2021-08-31,PSRI_sd,0.047
+señal por variable,2021-08-31,REr_sd,0.025
+señal por variable,2021-08-31,nir_sd,-0.417
+señal por variable,2021-08-31,red_sd,-0.19
+señal por variable,2021-08-31,REr,-0.427
+señal por variable,2021-08-31,MTCI_PS,0.181

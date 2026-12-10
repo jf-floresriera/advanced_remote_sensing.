@@ -1,0 +1,21 @@
+objetivo,predictores,validacion,modelo,n,R2,RMSE,rho,AUC,F1,kappa
+anomalía dentro de la fecha,bandas + índices (anomalía),bloques espaciales,Ridge,669,0.014,0.281,0.082,,,
+anomalía dentro de la fecha,bandas + índices (anomalía),bloques espaciales,Random Forest,669,0.014,0.281,0.131,,,
+anomalía dentro de la fecha,bandas + índices (anomalía),bloques espaciales,Boosting (tipo XGBoost),669,-0.026,0.286,0.163,,,
+anomalía dentro de la fecha,bandas + índices (anomalía),fecha fuera,Ridge,669,-0.093,0.296,0.073,,,
+anomalía dentro de la fecha,bandas + índices (anomalía),fecha fuera,Random Forest,669,-0.084,0.294,0.03,,,
+anomalía dentro de la fecha,bandas + índices (anomalía),fecha fuera,Boosting (tipo XGBoost),669,-0.175,0.306,-0.025,,,
+severidad log(1+%),bandas + índices + DAP,bloques espaciales,Ridge,669,0.826,0.304,0.804,,,
+severidad log(1+%),bandas + índices + DAP,bloques espaciales,Random Forest,669,0.864,0.268,0.894,,,
+severidad log(1+%),bandas + índices + DAP,bloques espaciales,Boosting (tipo XGBoost),669,0.861,0.271,0.842,,,
+severidad log(1+%),bandas + índices + DAP,fecha fuera,Ridge,669,-1.108,1.057,0.594,,,
+severidad log(1+%),bandas + índices + DAP,fecha fuera,Random Forest,669,-0.075,0.755,0.309,,,
+severidad log(1+%),bandas + índices + DAP,fecha fuera,Boosting (tipo XGBoost),669,-0.06,0.749,0.298,,,
+severidad log(1+%),solo DAP,bloques espaciales,Ridge,669,0.626,0.445,0.895,,,
+severidad log(1+%),solo DAP,bloques espaciales,Random Forest,669,0.848,0.284,0.891,,,
+severidad log(1+%),solo DAP,bloques espaciales,Boosting (tipo XGBoost),669,0.848,0.284,0.891,,,
+severidad log(1+%),solo DAP,fecha fuera,Ridge,669,-0.293,0.828,0.607,,,
+severidad log(1+%),solo DAP,fecha fuera,Random Forest,669,0.012,0.724,0.465,,,
+severidad log(1+%),solo DAP,fecha fuera,Boosting (tipo XGBoost),669,0.013,0.724,0.465,,,
+celda sobre la mediana de la fecha (clasificación),bandas + índices (anomalía),bloques espaciales,Random Forest,669,,,,0.668,0.472,0.208
+celda sobre la mediana de la fecha (clasificación),bandas + índices (anomalía),bloques espaciales,Boosting (tipo XGBoost),669,,,,0.666,0.506,0.207

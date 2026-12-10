@@ -1,0 +1,13 @@
+anio,predictores,validacion,modelo,n,R2,rho
+2024,clima + etapa + DAP,fecha fuera,Random Forest,810,0.642,0.833
+2024,clima + etapa + DAP,fecha fuera,Boosting (tipo XGBoost),810,0.284,0.724
+2024,clima + etapa + DAP,bloques espaciales,Random Forest,810,0.945,0.957
+2024,clima + etapa + DAP,bloques espaciales,Boosting (tipo XGBoost),810,0.945,0.955
+2024,Planet,fecha fuera,Random Forest,810,0.14,0.442
+2024,Planet,fecha fuera,Boosting (tipo XGBoost),810,0.072,0.364
+2024,Planet,bloques espaciales,Random Forest,810,0.91,0.942
+2024,Planet,bloques espaciales,Boosting (tipo XGBoost),810,0.909,0.93
+2024,Planet + clima + etapa + DAP,fecha fuera,Random Forest,810,0.371,0.624
+2024,Planet + clima + etapa + DAP,fecha fuera,Boosting (tipo XGBoost),810,0.076,0.245
+2024,Planet + clima + etapa + DAP,bloques espaciales,Random Forest,810,0.944,0.96
+2024,Planet + clima + etapa + DAP,bloques espaciales,Boosting (tipo XGBoost),810,0.945,0.951

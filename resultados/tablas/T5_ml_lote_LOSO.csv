@@ -1,0 +1,31 @@
+objetivo,predictores,modelo,n,sitios_anio,R2,RMSE,rho
+severidad log(1+%),solo DAP,Ridge,58,10,-0.031,0.781,0.476
+severidad log(1+%),solo DAP,Random Forest,58,10,-0.229,0.853,0.453
+severidad log(1+%),solo DAP,Gradient Boosting,58,10,-0.883,1.056,0.23
+severidad log(1+%),clima,Ridge,58,10,-0.355,0.896,-0.122
+severidad log(1+%),clima,Random Forest,58,10,-0.239,0.856,0.25
+severidad log(1+%),clima,Gradient Boosting,58,10,-0.599,0.973,0.164
+severidad log(1+%),Sentinel-2,Ridge,58,10,-0.172,0.833,0.454
+severidad log(1+%),Sentinel-2,Random Forest,58,10,-0.035,0.783,0.419
+severidad log(1+%),Sentinel-2,Gradient Boosting,58,10,-0.287,0.873,0.38
+severidad log(1+%),S2 + clima,Ridge,58,10,-0.289,0.874,0.229
+severidad log(1+%),S2 + clima,Random Forest,58,10,0.046,0.751,0.288
+severidad log(1+%),S2 + clima,Gradient Boosting,58,10,-0.072,0.797,0.357
+severidad log(1+%),S2 + clima + DAP,Ridge,58,10,-0.263,0.865,0.232
+severidad log(1+%),S2 + clima + DAP,Random Forest,58,10,-0.007,0.772,0.283
+severidad log(1+%),S2 + clima + DAP,Gradient Boosting,58,10,-0.109,0.81,0.373
+incidencia %,solo DAP,Ridge,58,10,-0.084,45.778,0.222
+incidencia %,solo DAP,Random Forest,58,10,-0.043,44.904,0.327
+incidencia %,solo DAP,Gradient Boosting,58,10,-0.494,53.742,0.257
+incidencia %,clima,Ridge,58,10,-0.284,49.815,-0.022
+incidencia %,clima,Random Forest,58,10,-0.136,46.872,0.193
+incidencia %,clima,Gradient Boosting,58,10,-0.144,47.032,0.251
+incidencia %,Sentinel-2,Ridge,58,10,-0.197,48.107,0.223
+incidencia %,Sentinel-2,Random Forest,58,10,-0.171,47.582,0.062
+incidencia %,Sentinel-2,Gradient Boosting,58,10,-0.327,50.656,0.166
+incidencia %,S2 + clima,Ridge,58,10,-0.275,49.655,0.286
+incidencia %,S2 + clima,Random Forest,58,10,-0.175,47.653,0.147
+incidencia %,S2 + clima,Gradient Boosting,58,10,-0.104,46.2,0.228
+incidencia %,S2 + clima + DAP,Ridge,58,10,-0.395,51.924,0.221
+incidencia %,S2 + clima + DAP,Random Forest,58,10,-0.17,47.56,0.152
+incidencia %,S2 + clima + DAP,Gradient Boosting,58,10,-0.101,46.129,0.226

@@ -1,0 +1,10 @@
+predictores,modelo,n,R2,RMSE_etapas
+GDD,Ridge,77,0.791,4.195
+GDD,Random Forest,77,0.952,2.009
+GDD,Gradient Boosting,77,0.934,2.357
+Sentinel-2,Ridge,77,0.714,4.906
+Sentinel-2,Random Forest,77,0.491,6.55
+Sentinel-2,Gradient Boosting,77,0.513,6.401
+S2 + GDD,Ridge,77,0.891,3.027
+S2 + GDD,Random Forest,77,0.955,1.948
+S2 + GDD,Gradient Boosting,77,0.946,2.131

@@ -1,0 +1,18 @@
+Orden de la historia del artículo (copias revisadas; los scripts que las generan están en scripts/)
+Fig01  Área de estudio: EE.UU. -> Indiana -> una columna por localidad (Planet + NDVI S2)   fig01_area_estudio.py      LISTA
+Fig02  Cuatro localidades: severidad, incidencia, NDVI S2, clima NASA POWER, AUDPC (+ T1)    fig04_localidades.py       LISTA
+Fig03  PPAC 2024: mapas de severidad por celda                                                fig_ppac2024_paneles.py    LISTA
+Fig04  PPAC 2024: serie temporal de la epidemia y Sentinel-2                                  fig_ppac2024_paneles.py    LISTA
+Fig05  Sentinel-2 por celda (PPAC 2024, RICE 2021)                                            s2_celdas_analisis.py      LISTA
+Fig06  Modelos a nivel de lote: S2 + clima + DAP, validación un sitio-año fuera (+ T5)        ml_lote_clima_s2.py        LISTA
+Fig07  Fenología con Sentinel-2: índices vs etapa, modelos de etapa, fenometría, severidad vs etapa   fenologia_s2.py   LISTA
+Fig08  Planet vs Sentinel-2 por celda (PPAC 2021, 6 fechas)                                     planet_celdas_analisis.py  LISTA
+Fig09  Ridge, Random Forest y boosting tipo XGBoost por celda (Planet) + clasificación      planet_celdas_analisis.py  LISTA
+Suplementarias: S2 a nivel de lote (mapas de calor, mediana vs media), definiciones de severidad, inspección de lotes.
+Tablas: resultados/tablas/T1_sitios_anio.csv, T5_ml_lote_LOSO.csv; S2 lote y celda en s2_correlaciones_variables.csv y s2_celdas_modelos.csv.
+Regla: ninguna etiqueta, leyenda o texto puede quedar encima de otro elemento.
+Fig10  Planet + clima NASA POWER + fenología; efecto de la fila del ensayo (PPAC 2021)      planet_clima_fenologia.py  LISTA
+FigS1  (suplementaria) detección temprana y heterogeneidad intra-celda con Planet          planet_mejoras.py          LISTA
+PPAC 2024 (Planet): se generan solas al terminar scripts/auto_planet_2024.sh (sufijo _2024)
+FigS2-S4 (suplementarias) réplica PPAC 2024 con Planet: sin señal dentro de la fecha (severidad máx. 7 %)
+Fase2_RICE2021_* : segunda fase (RICE 2021 con Planet), no incluida en el manuscrito actual

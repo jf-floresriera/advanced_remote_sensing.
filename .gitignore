@@ -1,0 +1,50 @@
+# ===== BASE DE DATOS DE CAMPO: NUNCA SE SUBE (solo por solicitud al equipo de investigación) =====
+DF_FIELD_final.csv
+data_coordenadas.xlsx
+tablas_privadas/
+# Grilla GPS y polígonos de los lotes (derivan de las coordenadas de la base de datos)
+grillas/
+scripts/lotes.py
+scripts/mapa_interactivo.py
+scripts/s2_todos_sitios_lote.py
+# Cualquier csv/xlsx/parquet fuera de resultados/ se considera dato crudo
+*.csv
+*.xlsx
+*.xls
+*.parquet
+!resultados/*.csv
+!resultados/tablas/*.csv
+# ===== IMÁGENES PLANET: licencia de Planet Labs PBC, no se redistribuyen =====
+imagenes_planet/
+datos_planet/
+# Capas base descargables (Census, Natural Earth) y archivos pesados
+datos_base/
+*.tif
+*.tiff
+# Insumos con derechos de autor y plantillas de terceros
+*.pdf
+!resultados/figuras_publicacion/*.pdf
+remotesensing-template.*
+# Cuadernos con salidas (usuarios/rutas) y registros
+*.ipynb
+*.log
+resultados/mapa_interactivo.html
+manuscrito/~$*
+# Entornos y claves
+.venv/
+.env
+*.key
+.DS_Store
+__pycache__/
+*.bak
+
+# ===== Versiones intermedias u obsoletas (no forman parte del resultado final) =====
+resultados/*.png
+resultados/*.pdf
+resultados/s2_serie_v3_sesgado.csv
+resultados/s2_serie_ppac_rsp_viejo.csv
+resultados/s2_serie_completa.csv
+resultados/s2_serie_v2.csv
+resultados/s2_todos_sitios_lote.csv
+manuscrito/Manuscrito_TarSpot_RemoteSensing.docx
+PLAN_ARTICULO.md

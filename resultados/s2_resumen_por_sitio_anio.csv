@@ -1,0 +1,11 @@
+anio,sitio,n_fechas,n_pix,NDVI_pico,sev_max3_final,sev_sup_max,n_fechas_enf,r_sup,r_max3,r_suma3,r_prom3,r_max3_media,nota
+2021,PPAC,10,153,0.89,49.1,43.1,7,-0.6071428571428572,-0.6071428571428572,-0.6071428571428572,-0.6071428571428572,-0.6071428571428572,supone la misma ubicación qu
+2021,RSP,8,2736,0.87,10.4,5.7,4,-0.39999999999999997,-0.39999999999999997,-0.39999999999999997,-0.39999999999999997,-0.19999999999999998,RICE aproximada adoptada
+2021,SWPAC,9,182,0.85,0.1,0.0,1,,,,,,preprint; centro supuesto
+2022,PPAC,5,153,0.63,0.2,0.0,1,,,,,,2022 tuvo 9x11: usa el lote 
+2022,RNP,5,2736,0.7,0.3,0.2,1,,,,,,RNP puede ser otro pivote: N
+2022,SEPAC,4,429,0.6,0.0,0.0,0,,,,,,preprint; centro supuesto
+2023,PPAC,3,153,0.61,0.5,0.1,2,,,,,,supone la misma ubicación qu
+2023,RSP,3,2736,0.62,0.0,0.0,0,,,,,,RICE aproximada adoptada
+2023,SEPAC,2,352,0.69,0.0,0.0,0,,,,,,"preprint; centro supuesto, 1"
+2024,PPAC,9,153,0.64,12.8,7.3,4,-0.7999999999999999,-0.7999999999999999,-0.7999999999999999,-0.7999999999999999,-0.7999999999999999,GPS real

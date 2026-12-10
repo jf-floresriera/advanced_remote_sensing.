@@ -1,0 +1,13 @@
+anio,validacion,modelo,R2_fijos,rho_fijos,R2_ajustados,rho_ajustados,hiperparametros_mas_elegidos
+2021,bloques espaciales,Ridge,0.036,0.331,0.055,0.357,{'ridge__alpha': 100}
+2021,bloques espaciales,Random Forest,0.221,0.392,0.23,0.4,"{'max_depth': 3, 'max_features': 1.0, 'min_samples_leaf': 3}"
+2021,bloques espaciales,Boosting (tipo XGBoost),0.166,0.373,0.205,0.392,"{'l2_regularization': 0, 'learning_rate': 0.03, 'max_depth': 2, 'max_iter': 100}"
+2021,fila fuera,Ridge,0.09,0.285,0.089,0.287,{'ridge__alpha': 100}
+2021,fila fuera,Random Forest,0.096,0.282,0.089,0.279,"{'max_depth': 3, 'max_features': 0.3, 'min_samples_leaf': 3}"
+2021,fila fuera,Boosting (tipo XGBoost),0.053,0.263,0.105,0.312,"{'l2_regularization': 1.0, 'learning_rate': 0.03, 'max_depth': 2, 'max_iter': 100}"
+2024,bloques espaciales,Ridge,-0.04,0.065,-0.017,0.071,{'ridge__alpha': 100}
+2024,bloques espaciales,Random Forest,-0.008,0.073,-0.014,0.062,"{'max_depth': None, 'max_features': 0.3, 'min_samples_leaf': 3}"
+2024,bloques espaciales,Boosting (tipo XGBoost),-0.116,0.058,-0.009,0.078,"{'l2_regularization': 0, 'learning_rate': 0.03, 'max_depth': 2, 'max_iter': 100}"
+2024,fila fuera,Ridge,-0.042,-0.006,-0.039,-0.043,{'ridge__alpha': 100}
+2024,fila fuera,Random Forest,-0.06,-0.025,-0.038,-0.015,"{'max_depth': 3, 'max_features': 0.3, 'min_samples_leaf': 25}"
+2024,fila fuera,Boosting (tipo XGBoost),-0.163,-0.028,-0.056,-0.021,"{'l2_regularization': 0, 'learning_rate': 0.03, 'max_depth': 2, 'max_iter': 100}"

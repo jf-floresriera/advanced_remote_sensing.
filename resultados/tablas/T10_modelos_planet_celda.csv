@@ -1,0 +1,21 @@
+objetivo,predictores,validacion,modelo,n,R2,RMSE,rho,AUC,F1,kappa
+anomalía dentro de la fecha,bandas + índices (anomalía),bloques espaciales,Ridge,810,0.054,0.395,0.33,,,
+anomalía dentro de la fecha,bandas + índices (anomalía),bloques espaciales,Random Forest,810,0.221,0.358,0.392,,,
+anomalía dentro de la fecha,bandas + índices (anomalía),bloques espaciales,Boosting (tipo XGBoost),810,0.166,0.37,0.373,,,
+anomalía dentro de la fecha,bandas + índices (anomalía),fecha fuera,Ridge,810,0.065,0.392,0.358,,,
+anomalía dentro de la fecha,bandas + índices (anomalía),fecha fuera,Random Forest,810,0.144,0.375,0.378,,,
+anomalía dentro de la fecha,bandas + índices (anomalía),fecha fuera,Boosting (tipo XGBoost),810,0.059,0.393,0.35,,,
+severidad log(1+%),bandas + índices + DAP,bloques espaciales,Ridge,810,0.877,0.384,0.905,,,
+severidad log(1+%),bandas + índices + DAP,bloques espaciales,Random Forest,810,0.9,0.346,0.94,,,
+severidad log(1+%),bandas + índices + DAP,bloques espaciales,Boosting (tipo XGBoost),810,0.891,0.361,0.923,,,
+severidad log(1+%),bandas + índices + DAP,fecha fuera,Ridge,810,0.595,0.698,0.587,,,
+severidad log(1+%),bandas + índices + DAP,fecha fuera,Random Forest,810,0.293,0.921,0.278,,,
+severidad log(1+%),bandas + índices + DAP,fecha fuera,Boosting (tipo XGBoost),810,0.322,0.902,0.267,,,
+severidad log(1+%),solo DAP,bloques espaciales,Ridge,810,0.74,0.559,0.913,,,
+severidad log(1+%),solo DAP,bloques espaciales,Random Forest,810,0.864,0.404,0.911,,,
+severidad log(1+%),solo DAP,bloques espaciales,Boosting (tipo XGBoost),810,0.864,0.404,0.911,,,
+severidad log(1+%),solo DAP,fecha fuera,Ridge,810,0.614,0.681,0.883,,,
+severidad log(1+%),solo DAP,fecha fuera,Random Forest,810,0.524,0.756,0.812,,,
+severidad log(1+%),solo DAP,fecha fuera,Boosting (tipo XGBoost),810,0.524,0.756,0.812,,,
+celda sobre la mediana de la fecha (clasificación),bandas + índices (anomalía),bloques espaciales,Random Forest,810,,,,0.683,0.612,0.255
+celda sobre la mediana de la fecha (clasificación),bandas + índices (anomalía),bloques espaciales,Boosting (tipo XGBoost),810,,,,0.674,0.614,0.254

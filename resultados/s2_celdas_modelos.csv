@@ -1,0 +1,37 @@
+sitio,anio,validacion,predictores,modelo,n,R2,RMSE,MAE
+PPAC,2024,bloques espaciales,solo DAP,Ridge,540,0.856,0.325,0.264
+PPAC,2024,bloques espaciales,solo DAP,Random Forest,540,0.921,0.241,0.171
+PPAC,2024,bloques espaciales,solo DAP,Gradient Boosting,540,0.921,0.241,0.171
+PPAC,2024,bloques espaciales,índices (anomalía),Ridge,540,-0.22,0.947,0.826
+PPAC,2024,bloques espaciales,índices (anomalía),Random Forest,540,0.469,0.625,0.496
+PPAC,2024,bloques espaciales,índices (anomalía),Gradient Boosting,540,0.488,0.613,0.491
+PPAC,2024,bloques espaciales,índices + DAP,Ridge,540,0.855,0.326,0.266
+PPAC,2024,bloques espaciales,índices + DAP,Random Forest,540,0.923,0.238,0.164
+PPAC,2024,bloques espaciales,índices + DAP,Gradient Boosting,540,0.923,0.237,0.174
+PPAC,2024,fecha fuera,solo DAP,Ridge,540,0.569,0.563,0.482
+PPAC,2024,fecha fuera,solo DAP,Random Forest,540,-0.052,0.879,0.783
+PPAC,2024,fecha fuera,solo DAP,Gradient Boosting,540,-0.052,0.879,0.784
+PPAC,2024,fecha fuera,índices (anomalía),Ridge,540,-0.728,1.127,1.042
+PPAC,2024,fecha fuera,índices (anomalía),Random Forest,540,-0.493,1.048,0.954
+PPAC,2024,fecha fuera,índices (anomalía),Gradient Boosting,540,-0.387,1.01,0.905
+PPAC,2024,fecha fuera,índices + DAP,Ridge,540,0.537,0.583,0.485
+PPAC,2024,fecha fuera,índices + DAP,Random Forest,540,-0.08,0.891,0.786
+PPAC,2024,fecha fuera,índices + DAP,Gradient Boosting,540,-0.083,0.892,0.8
+RSP,2021,bloques espaciales,solo DAP,Ridge,399,0.722,0.443,0.348
+RSP,2021,bloques espaciales,solo DAP,Random Forest,399,0.809,0.367,0.235
+RSP,2021,bloques espaciales,solo DAP,Gradient Boosting,399,0.809,0.367,0.235
+RSP,2021,bloques espaciales,índices (anomalía),Ridge,399,0.2,0.752,0.606
+RSP,2021,bloques espaciales,índices (anomalía),Random Forest,399,0.443,0.627,0.448
+RSP,2021,bloques espaciales,índices (anomalía),Gradient Boosting,399,0.399,0.652,0.476
+RSP,2021,bloques espaciales,índices + DAP,Ridge,399,0.762,0.41,0.304
+RSP,2021,bloques espaciales,índices + DAP,Random Forest,399,0.821,0.356,0.225
+RSP,2021,bloques espaciales,índices + DAP,Gradient Boosting,399,0.814,0.362,0.236
+RSP,2021,fecha fuera,solo DAP,Ridge,399,-0.417,1.0,0.899
+RSP,2021,fecha fuera,solo DAP,Random Forest,399,-0.266,0.946,0.644
+RSP,2021,fecha fuera,solo DAP,Gradient Boosting,399,-0.266,0.946,0.644
+RSP,2021,fecha fuera,índices (anomalía),Ridge,399,-1.28,1.269,1.165
+RSP,2021,fecha fuera,índices (anomalía),Random Forest,399,-1.953,1.444,1.335
+RSP,2021,fecha fuera,índices (anomalía),Gradient Boosting,399,-2.063,1.471,1.359
+RSP,2021,fecha fuera,índices + DAP,Ridge,399,-0.946,1.172,0.974
+RSP,2021,fecha fuera,índices + DAP,Random Forest,399,-0.28,0.951,0.656
+RSP,2021,fecha fuera,índices + DAP,Gradient Boosting,399,-0.292,0.955,0.66

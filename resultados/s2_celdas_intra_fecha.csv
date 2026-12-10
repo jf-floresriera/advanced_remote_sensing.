@@ -1,0 +1,7 @@
+sitio,modelo,n,R2_intra_fecha,r_Spearman
+PPAC,Ridge,540,0.0,0.199
+PPAC,Random Forest,540,-0.01,0.256
+PPAC,Gradient Boosting,540,-0.039,0.228
+RSP,Ridge,399,-0.01,0.014
+RSP,Random Forest,399,-0.065,0.073
+RSP,Gradient Boosting,399,-0.084,0.118

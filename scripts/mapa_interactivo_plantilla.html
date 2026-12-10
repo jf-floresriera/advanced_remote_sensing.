@@ -1,0 +1,57 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Ubicar grilla</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>body{margin:0;font:13px sans-serif}#map{position:absolute;inset:0 0 0 270px}#p{position:absolute;left:0;top:0;bottom:0;width:270px;padding:8px;box-sizing:border-box;background:#fff;overflow:auto}
+input,select{width:100%;box-sizing:border-box;margin:2px 0 6px}textarea{width:100%;height:110px}button{margin:2px 0;width:100%}</style></head><body>
+<div id="p"><b>Sitio</b><select id="s"></select>
+<b>Mapa base</b><select id="b"></select>
+Mover la grilla: arrastre el punto azul (centro) o use las flechas del teclado (1 m; Shift = 5 m).
+<label>Giro (grados, antihorario)</label><input id="rot" type="range" min="-45" max="45" step="0.5" value="0"><span id="rv">0</span>
+<label>Columnas</label><input id="ew" type="number" min="1">
+<label>Filas</label><input id="ns" type="number" min="1">
+<label>Opacidad relleno</label><input id="op" type="range" min="0" max="0.5" step="0.05" value="0.05">
+<button id="rs">Restablecer</button><hr><b>Dibujar el lote a mano (polígono)</b><br>
+<button id="d1">1. Empezar a dibujar (clic en cada esquina)</button><button id="d2">2. Terminar polígono</button><button id="d3">Borrar dibujo</button>
+Después de terminar puede arrastrar los vértices. Cada sitio guarda su dibujo.<textarea id="poly" readonly></textarea><hr><b>Resultado grilla</b><textarea id="out" readonly></textarea></div><div id="map"></div>
+<script>
+const S=__SITIOS__, M=111080, map=L.map('map',{maxZoom:21});
+const B={"Esri satelite":L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:21,maxNativeZoom:19}),
+"Esri Clarity (otra fecha)":L.tileLayer('https://clarity.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:21,maxNativeZoom:19}),
+"USGS (NAIP, EE.UU.)":L.tileLayer('https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}',{maxZoom:21,maxNativeZoom:16}),
+"Sentinel-2 sin nubes 2020":L.tileLayer('https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2020_3857/default/g/{z}/{y}/{x}.jpg',{maxZoom:21,maxNativeZoom:14})};
+const ss=document.getElementById('s'),bb=document.getElementById('b');
+Object.keys(S).forEach(k=>ss.add(new Option(k)));Object.keys(B).forEach(k=>bb.add(new Option(k)));
+let cur=B["Esri satelite"].addTo(map),layer=L.layerGroup().addTo(map),mk,site,c0,ctr;
+bb.onchange=()=>{map.removeLayer(cur);cur=B[bb.value].addTo(map)};
+function pt(lat,lon,x,y,r){ // x este, y norte (m) relativos al centro, giro antihorario r
+ const a=r*Math.PI/180,X=x*Math.cos(a)-y*Math.sin(a),Y=x*Math.sin(a)+y*Math.cos(a);
+ return [lat+Y/M,lon+X/(M*Math.cos(lat*Math.PI/180))]}
+function draw(){layer.clearLayers();const ns=+document.getElementById('ns').value,ew=+document.getElementById('ew').value,r=+document.getElementById('rot').value,op=+document.getElementById('op').value;
+ const [la,lo]=ctr,h=ns*site.dns/2,w=ew*site.dew/2,P=(x,y)=>pt(la,lo,x,y,r);
+ L.polygon([P(-w,-h),P(w,-h),P(w,h),P(-w,h)],{color:'#ff0',weight:2,fillOpacity:op}).addTo(layer);
+ for(let i=1;i<ns;i++)L.polyline([P(-w,-h+i*site.dns),P(w,-h+i*site.dns)],{color:'#ff0',weight:.7}).addTo(layer);
+ for(let j=1;j<ew;j++)L.polyline([P(-w+j*site.dew,-h),P(-w+j*site.dew,h)],{color:'#ff0',weight:.7}).addTo(layer);
+ const t=P(-w,h);L.marker(t,{icon:L.divIcon({html:'<b style="color:#fff;background:#d00;padding:1px 3px">NO (A1)</b>',className:''})}).addTo(layer);
+ document.getElementById('rv').textContent=r;
+ const dx=(lo-c0[1])*M*Math.cos(c0[0]*Math.PI/180),dy=(la-c0[0])*M;
+ document.getElementById('out').value=ss.value+"\ncentro lat,lon: "+la.toFixed(6)+", "+lo.toFixed(6)+"\ndesplazamiento vs. actual: dx="+dx.toFixed(0)+" m (este), dy="+dy.toFixed(0)+" m (norte)\ngiro: "+r+" grados\nfilas x columnas: "+ns+" x "+ew;}
+var load=function(){site=S[ss.value];c0=site.c.slice();ctr=site.c.slice();document.getElementById('ns').value=site.ns;document.getElementById('ew').value=site.ew;document.getElementById('rot').value=0;
+ if(mk)map.removeLayer(mk);map.setView(ctr,19);mk=L.marker(ctr,{draggable:true}).addTo(map);mk.on('drag',e=>{const p=e.target.getLatLng();ctr=[p.lat,p.lng];draw()});draw()};
+ss.onchange=load;document.getElementById('rs').onclick=load;['rot','ns','ew','op'].forEach(i=>document.getElementById(i).oninput=draw);
+document.addEventListener('keydown',e=>{const d=e.shiftKey?5:1,k=e.key;if(!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(k)||e.target.tagName=='INPUT')return;e.preventDefault();
+ if(k=='ArrowUp')ctr[0]+=d/M;if(k=='ArrowDown')ctr[0]-=d/M;if(k=='ArrowLeft')ctr[1]-=d/(M*Math.cos(ctr[0]*Math.PI/180));if(k=='ArrowRight')ctr[1]+=d/(M*Math.cos(ctr[0]*Math.PI/180));mk.setLatLng(ctr);draw()});
+let drawing=false,pts=[],pl=L.layerGroup().addTo(map),vm=[];
+const key=()=>"poly_"+ss.value;
+function showPoly(){pl.clearLayers();if(pts.length>1)L.polygon(pts,{color:'#0ff',weight:3,fillOpacity:.08}).addTo(pl);
+ vm=pts.map((q,i)=>{const m=L.circleMarker(q,{radius:5,color:'#0ff',fillOpacity:1}).addTo(pl);return m});
+ const g=pts.map(q=>[+q[1].toFixed(7),+q[0].toFixed(7)]);if(g.length>2)g.push(g[0]);
+ document.getElementById('poly').value=pts.length>2&&!drawing?ss.value+"\n"+JSON.stringify(g):"";localStorage.setItem(key(),JSON.stringify(pts))}
+function loadPoly(){pts=JSON.parse(localStorage.getItem(key())||"[]");drawing=false;showPoly();enableDrag()}
+function enableDrag(){if(drawing)return;pl.eachLayer(l=>{});vm.forEach((m,i)=>{m.on('mousedown',e=>{L.DomEvent.stop(e);map.dragging.disable();const mv=ev=>{pts[i]=[ev.latlng.lat,ev.latlng.lng];showPoly();enableDrag()};map.on('mousemove',mv);map.once('mouseup',()=>{map.off('mousemove',mv);map.dragging.enable()})})})}
+map.on('click',e=>{if(!drawing)return;pts.push([e.latlng.lat,e.latlng.lng]);showPoly()});
+document.getElementById('d1').onclick=()=>{pts=[];drawing=true;showPoly()};
+document.getElementById('d2').onclick=()=>{drawing=false;showPoly();enableDrag()};
+document.getElementById('d3').onclick=()=>{pts=[];drawing=false;showPoly()};
+const _l=load;load=function(){_l();loadPoly()};ss.onchange=load;document.getElementById('rs').onclick=load;
+load();
+</script></body></html>

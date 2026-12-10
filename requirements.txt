@@ -1,0 +1,15 @@
+# Python 3.9+
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+rasterio
+shapely
+pyproj
+geopandas
+pystac-client
+planetary-computer
+requests
+pillow
+python-docx
